@@ -1,3 +1,8 @@
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
 android {
     namespace = "com.seyam.ai"
     compileSdk = 35
@@ -18,5 +23,4 @@ android {
     kotlinOptions {
         jvmTarget = "21"
     }
-}    }
 }
